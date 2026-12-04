@@ -14,3 +14,7 @@ Tracking only; never merge this branch or base contribution PRs on it.
 
 ## Log
 - 2026-12-04: Upstream parent verified; tracking initialized. No new contribution submitted.
+
+## 2026-12-04 — policy gate
+- Upstream main at 5ec655e7afbf9fada5d20226fa33a21b610cf5bb. CONTRIBUTING.md explicitly prohibits external PRs to v3/main; v2 only accepts critical bug/security fixes after prior issue discussion. No open issues in fetched current issue list; one maintainer docs PR. No own upstream PR found.
+- Do not submit against main or manufacture security issues. Revisit only when policy changes or eligible critical v2 issue exists. No changes outside tracking branch.
